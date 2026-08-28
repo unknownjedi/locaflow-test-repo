@@ -1,0 +1,8 @@
+{
+  "welcome": "Hola, {name}!",
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre nosotros",
+    "contact": "Contacto"
+  }
+}
