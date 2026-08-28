@@ -1,0 +1,30 @@
+version: "1.0"
+
+project:
+  base_language: "en"
+  paths:
+    - "locales/en/**/*.json"
+
+targets:
+  languages: ["es", "fr"]
+  output_paths:
+    - "locales/{{lang}}/**/*.json"
+
+pipeline:
+  trigger:
+    events: ["push"]
+    branches: ["main"]
+  branching:
+    strategy: "create_pr"
+    source_branch: "main"
+    target_branch_pattern: "l10n/update-{{timestamp}}"
+
+ai_agent:
+  default_provider: "cli:copilot"
+  default_model: "gpt-5.1"
+
+quality_assurance:
+  primary_gate: "comet-qe"
+  comet_threshold: 70
+  secondary_analysis: "llm-as-a-judge"
+  mqm_evaluator_model: "openai/gpt-4o"
