@@ -1,0 +1,11 @@
+{
+  "welcome": "Hola, {name}!",
+  "cart": {
+    "itemCount": "{count, plural, one {# artículo} other {# artículos}} en tu carrito"
+  },
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre nosotros",
+    "contact": "Contacto"
+  }
+}
