@@ -21,7 +21,7 @@ pipeline:
 
 ai_agent:
   default_provider: "cli:copilot"
-  default_model: "gpt-5.1"
+  default_model: "auto"
 
 quality_assurance:
   primary_gate: "comet-qe"
